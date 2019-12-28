@@ -20,6 +20,9 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 401.834 | 43893 | 2018-111T | FLOCK 3K 4 | 2019-12-28T01:51 | Many other FLOCK sats in this area. |
 | 401.951 | 44887 | 2019-093J | Unknown | 2019-12-27T14:23 | Rocket Body? |
 | 402.010 | 43130 | 2018-004V | ARKYD 6A | 2019-12-28T01:28 | Also on 401.989 |
+| 402.106 | 43837 | 2018-102G | Unknown | 2019-12-28T01:35 | |
+| 402.300 | 44705 | 2019-072C | HUANGPU-1 | 2019-12-28T01:27 | |
 | 402.380 | 44852 | 2019-089A | Unknown | 2019-12-28T01:50 | Rocket Body? |
+| 403.140 | 43884 | 2018-111J | LEMUR 2 REMY-COLTON | 2019-12-28T01:32 | |
 
 
