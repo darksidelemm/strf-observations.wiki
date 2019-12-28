@@ -13,11 +13,13 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 401.400 | 44349 | 2019-036L | FORMOSAT 7-1 | 2019-12-28T01:47 | CW |
 | 401.540 | 43744 | 2018-096AB | HIBER-1 | 2019-12-28T01:46 | |
 | 401.545 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
-| 401.548 | 44884 | 2019-093F | Unknown | 2019-12-27T14:23 | |
+| 401.548 | 44884 | 2019-093F | Unknown | 2019-12-27T14:23 | Also observed on 402.047 |
 | 401.555 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
 | 401.650 | 44488 | 2019-052C | Unknown | 2019-12-22T12:52 | |
 | 401.750 | 44889 | 2019-093K | Unknown | 2019-12-27T14:23 | Also observed on 402.250 |
+| 401.834 | 43893 | 2018-111T | FLOCK 3K 4 | 2019-12-28T01:51 | Many other FLOCK sats in this area. |
 | 401.951 | 44887 | 2019-093J | Unknown | 2019-12-27T14:23 | Rocket Body? |
+| 402.010 | 43130 | 2018-004V | ARKYD 6A | 2019-12-28T01:28 | Also on 401.989 |
 | 402.380 | 44852 | 2019-089A | Unknown | 2019-12-28T01:50 | Rocket Body? |
 
 
