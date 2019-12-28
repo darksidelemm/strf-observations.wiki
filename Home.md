@@ -1,5 +1,7 @@
 # 400 MHz Commercial Band
 
+This table aims to be a census of beaconing sats in the 400 MHz commercial band, based on doppler observations from my station in South Australia.
+
 | Frequency (MHz) | Object No. | Intl. ID | Name | Last Observed | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 400.100 | 25984 | 1999-065E | ORBCOMM FM 36 | 2019-12-22T14:36 | CW |
