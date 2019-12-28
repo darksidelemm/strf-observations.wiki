@@ -11,6 +11,7 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 400.799 | 43157 | 2018-008C | KEPLER-0 | 2019-12-22T12:57 | |
 | 400.900 | 44353 | 2019-036Q | FORMOSAT 7-6 | 2019-12-27T12:50 | |
 | 401.400 | 44349 | 2019-036L | FORMOSAT 7-1 | 2019-12-28T01:47 | CW |
+| 401.540 | 43744 | 2018-096AB | HIBER-1 | 2019-12-28T01:46 | |
 | 401.545 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
 | 401.548 | 44884 | 2019-093F | Unknown | 2019-12-27T14:23 | |
 | 401.555 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
