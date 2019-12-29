@@ -9,6 +9,7 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 400.532 | **25991 or 44537** | TBD | TBD | 2019-12-28T05:05 | **Need another observation to be sure.** |
 | 400.550 | 43813 | 2018-099BH | BRIO | 2019-12-22T12:51 | FSK, also spotted on 401.050 |
 | 400.661 | 43834 | 2018-102D | Unknown | 2019-12-28T01:26 | FSK |
+| 400.687 | 43839 | 2018-102J | Unknown | 2019-12-28T13:39 | |
 | 400.799 | 43157 | 2018-008C | KEPLER-0 | 2019-12-22T12:57 | |
 | 400.900 | 44353 | 2019-036Q | FORMOSAT 7-6 | 2019-12-27T12:50 | |
 | 401.300 | 43196 | 2018-015E | GOMX4-B | 2019-12-28T04:29 | |
@@ -32,6 +33,10 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 401.800 | 42860 | 2017-042AM | FLOCK 2K 21 | 2019-12-28T11:53 | |
 | 401.800 | 42867 | 2017-042AU | FLOCK 2K 37 | 2019-12-28T11:33 | |
 | 401.834 | 43893 | 2018-111T | FLOCK 3K 4 | 2019-12-28T01:51 | Many other FLOCK sats in this area. |
+| 401.834 | 42010 | 2017-008BQ | FLOCK 3P 4 | 2019-12-28T13:07 | |
+| 401.834 | 43727 | 2018-096J | FLOCK 3R 8 | 2019-12-28T13:30 | |
+| 401.834 | 42031 | 2017-008CM | FLOCK 3P 46 | 2019-12-28T13:19 | |
+| 401.834 | 43788 | 2018-099AG | FLOCK 3S 3 | 019-12-28T13:38 | |
 | 401.951 | 44887 | 2019-093J | Unknown | 2019-12-27T14:23 | Rocket Body - CZ-4B |
 | 402.010 | 43130 | 2018-004V | ARKYD 6A | 2019-12-28T01:28 | Also on 401.989 |
 | 402.106 | 43837 | 2018-102G | Unknown | 2019-12-28T01:35 | |
