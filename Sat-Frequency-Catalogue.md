@@ -21,8 +21,15 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 401.545 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
 | 401.548 | 44884 | 2019-093F | Unknown | 2019-12-27T14:23 | Also observed on 402.047 |
 | 401.555 | 44881 | 2019-093C | Unknown | 2019-12-21T00:52 | Not observed as of 2019-12-27 |
+| 401.620 | 43737 | 2018-096U | CICERO 8 | 2019-12-28T13:23 | |
 | 401.650 | 44488 | 2019-052C | Unknown | 2019-12-22T12:52 | |
+| 401.650 | 42786 | 2017-036X | BLUE DIAMOND | 2019-12-28T11:49 | |
+| 401.650 | 42783 | 2017-036U | RED DIAMOND | 2019-12-28T11:52 | |
+| 401.650 | 42785 | 2017-036W | GREEN DIAMOND | 2019-12-28T11:52 | Inferred based on diamond blue/red obs. |
+| 401.700 | 43143 | 2018-004AJ | CICERO 7 | 2019-12-28T12:56 | |
 | 401.750 | 44889 | 2019-093K | Unknown | 2019-12-27T14:23 | Also observed on 402.250 |
+| 401.800 | 42860 | 2017-042AM | FLOCK 2K 21 | 2019-12-28T11:53 | |
+| 401.800 | 42867 | 2017-042AU | FLOCK 2K 37 | 2019-12-28T11:33 | |
 | 401.834 | 43893 | 2018-111T | FLOCK 3K 4 | 2019-12-28T01:51 | Many other FLOCK sats in this area. |
 | 401.951 | 44887 | 2019-093J | Unknown | 2019-12-27T14:23 | Rocket Body? |
 | 402.010 | 43130 | 2018-004V | ARKYD 6A | 2019-12-28T01:28 | Also on 401.989 |
@@ -31,5 +38,5 @@ This table aims to be a census of beaconing sats in the 400 MHz commercial band,
 | 402.300 | 44705 | 2019-072C | HUANGPU-1 | 2019-12-28T01:27 | |
 | 402.380 | 44852 | 2019-089A | Unknown | 2019-12-28T01:50 | Rocket Body? |
 | 403.140 | 43884 | 2018-111J | LEMUR 2 REMY-COLTON | 2019-12-28T01:32 | |
-
+| 403.170 | 44085 | 2019-018H | LEMUR-2 BEAUDACIOUS | 2019-12-28T11:45 | |
 
